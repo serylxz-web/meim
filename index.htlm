@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesona Wisata Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header & Navigasi -->
+    <header class="navbar">
+        <div class="logo">Pesona Indonesia</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#profil">Profil</a></li>
+                <li><a href="#kegiatan">Kegiatan</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero / Section Home -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Jelajahi Keindahan Nusantara</h1>
+            <p>Temukan surga tersembunyi dari Sabang sampai Merauke.</p>
+            <a href="#profil" class="btn">Mulai Petualangan</a>
+        </div>
+    </section>
+
+    <!-- Section Profil Wisata -->
+    <section id="profil" class="container">
+        <h2>Destinasi Unggulan</h2>
+        <div class="card-grid">
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80" alt="Keindahan Bali">
+                <div class="card-body">
+                    <h3>Pulau Bali</h3>
+                    <p>Terkenal dengan pantai yang memukau, kebudayaan yang kaya, dan kearifan lokal yang ramah wisatawan.</p>
+                </div>
+            </article>
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1516690561799-46d8f74f9abf?auto=format&fit=crop&w=800&q=80" alt="Danau Toba">
+                <div class="card-body">
+                    <h3>Danau Toba</h3>
+                    <p>Danau vulkanik terbesar di dunia dengan keindahan Pulau Samosir di tengahnya yang sarat akan sejarah.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Section Tabel Kegiatan -->
+    <section id="kegiatan" class="container bg-light">
+        <h2>Jadwal Kegiatan Wisata 2026</h2>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama Kegiatan</th>
+                        <th>Lokasi</th>
+                        <th>Bulan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Festival Pesta Kesenian Bali</td>
+                        <td>Denpasar, Bali</td>
+                        <td>Juni - Juli</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Festival Danau Toba</td>
+                        <td>Sumatera Utara</td>
+                        <td>Agustus</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Pesta Adat Toraja (Rambu Solo)</td>
+                        <td>Tana Toraja, Sulawesi Selatan</td>
+                        <td>Desember</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Section Formulir Kontak -->
+    <section id="kontak" class="container">
+        <h2>Hubungi Kami</h2>
+        <p class="section-subtitle">Dapatkan informasi paket wisata dan penawaran terbaik.</p>
+        <form class="contact-form">
+            <div class="form-group">
+                <label for="nama">Nama Lengkap</label>
+                <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Alamat Email</label>
+                <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+            </div>
+            <div class="form-group">
+                <label for="pesan">Pesan / Pertanyaan</label>
+                <textarea id="pesan" name="pesan" rows="4" placeholder="Tuliskan pesan Anda..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-submit">Kirim Pesan</button>
+        </form>
+    </section>
+
+    <!-- Footer & Media Sosial -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Pesona Wisata Indonesia. All Rights Reserved.</p>
+            <div class="social-links">
+                <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+                <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+                <a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

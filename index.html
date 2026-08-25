@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Resmi SMA NEGERI 10 DEPOK</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome untuk Icon Medsos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- 1. FORM GATEWAY / ACCESS MODAL (Masuk sebelum akses website) -->
+    <div id="loginOverlay" class="login-modal-overlay">
+        <div class="login-box">
+            <h2>Selamat Datang</h2>
+            <p>Silakan isi data diri Anda untuk mengakses website profil SMA NEGERI 10 DEPOK.</p>
+            <form id="accessForm">
+                <div class="form-group">
+                    <label for="userName">Nama Lengkap:</label>
+                    <input type="text" id="userName" placeholder="Masukkan nama lengkap" required>
+                </div>
+                <div class="form-group">
+                    <label for="userEmail">Alamat Email:</label>
+                    <input type="email" id="userEmail" placeholder="nama@email.com" required>
+                </div>
+                <button type="submit" class="btn-submit">Masuk Website</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 2. KONTEN UTAMA WEBSITE (Tersembunyi sampai pengguna mengisi form) -->
+    <div id="mainContent" class="main-content hidden">
+        
+        <!-- Header & Navigasi -->
+        <header>
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>SMAN 10 DEPOK</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#profil">Profil</a></li>
+                        <li><a href="#galeri">Galeri</a></li>
+                        <li><a href="#kegiatan">Kegiatan</a></li>
+                        <li><a href="#siswa">Data Siswa</a></li>
+                        <li><a href="#kontak">Kontak</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Hero / Banner Section -->
+        <section class="hero">
+            <div class="hero-overlay">
+                <h2>Unggul dalam Prestasi, Berkarakter Lingkungan</h2>
+                <p>Selamat Datang, <span id="welcomeUser" class="highlight-user">Tamu</span>!</p>
+            </div>
+        </section>
+
+        <!-- Section Profil -->
+        <section id="profil" class="section-container">
+            <h2>Profil Sekolah</h2>
+            <div class="grid-2col">
+                <div class="text-content">
+                    <p>SMA NEGERI 10 DEPOK merupakan salah satu instansi pendidikan jenjang menengah atas terkemuka di Kota Depok. Sekolah ini bertekad membina generasi muda yang unggul secara akademis, berintegritas tinggi, serta memiliki kepedulian mendalam terhadap kelestarian lingkungan hidup.</p>
+                    <p>Dengan fasilitas pendukung modern serta tenaga pengajar profesional, SMA Negeri 10 Depok senantiasa mendorong siswa-siswi untuk berprestasi di bidang akademik maupun ekstrakurikuler.</p>
+                </div>
+                <div class="image-box">
+                    <img src="https://asset.kompas.com/crops/QzweiFMo_aqS4tvH3S1bc0q7u9M=/0x0:0x0/1200x800/data/photo/2023/11/13/6551d580644f2.jpg" alt="Gedung SMA NEGERI 10 DEPOK">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Galeri Foto -->
+        <section id="galeri" class="section-container bg-light">
+            <h2>Galeri & Kehidupan Kampus</h2>
+            <div class="grid-2col">
+                <div class="image-box">
+                    <img src="https://rricoid-assets.obs.ap-southeast-4.myhuaweicloud.com/berita/90/images/1689583146237-IMG-20230717-WA0026/1689583146237-IMG-20230717-WA0026.jpg" alt="Siswa SMAN 10 Depok">
+                </div>
+                <div class="text-content">
+                    <h3>Lingkungan Belajar yang Kondusif</h3>
+                    <p>Kami menciptakan ekosistem belajar yang inklusif, ramah anak, dan bebas dari tindakan perundungan (anti-bullying). Para siswa diajarkan nilai kepemimpinan, gotong royong, dan toleransi antar sesama.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Tabel Kegiatan Sekolah -->
+        <section id="kegiatan" class="section-container">
+            <h2>Jadwal Kegiatan Tahunan</h2>
+            <div class="table-wrapper">
+                <table class="custom-table">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama Kegiatan</th>
+                            <th>Waktu Pelaksanaan</th>
+                            <th>Keterangan</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Masa Pengenalan Lingkungan Sekolah (MPLS)</td>
+                            <td>Juli</td>
+                            <td>Wajib untuk siswa baru</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Pentas Seni & Budaya (PENSI)</td>
+                            <td>Oktober</td>
+                            <td>Ajang kreativitas bakat siswa</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Pekan Olahraga & Seni (PORSENI)</td>
+                            <td>Desember</td>
+                            <td>Kompetisi antar-kelas</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Section Tabel Data Siswa -->
+        <section id="siswa" class="section-container bg-light">
+            <h2>Daftar Perwakilan Siswa Prestasi</h2>
+            <div class="table-wrapper">
+                <table class="custom-table">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama Lengkap</th>
+                            <th>Kelas</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Aditya Pratama</td>
+                            <td>XII MIPA 1</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Siti Nurhaliza</td>
+                            <td>XII MIPA 2</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Budi Santoso</td>
+                            <td>XI IPS 1</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Dewi Anggraini</td>
+                            <td>X-A</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Section Formulir Kontak -->
+        <section id="kontak" class="section-container">
+            <h2>Formulir Kontak</h2>
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('Pesan Anda berhasil terkirim!');">
+                <div class="form-group">
+                    <label for="contactName">Nama Lengkap:</label>
+                    <input type="text" id="contactName" required>
+                </div>
+                <div class="form-group">
+                    <label for="contactEmail">Email:</label>
+                    <input type="email" id="contactEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Pesan / Pertanyaan:</label>
+                    <textarea id="message" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Kirim Pesan</button>
+            </form>
+        </section>
+
+        <!-- Footer & Social Links -->
+        <footer>
+            <div class="footer-container">
+                <p>&copy; 2026 SMA NEGERI 10 DEPOK. All Rights Reserved.</p>
+                <p>Temukan kami di media sosial:</p>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i> Instagram</a>
+                    <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i> Facebook</a>
+                    <a href="https://youtube.com" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i> YouTube</a>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Script Akses Modal Login -->
+    <script>
+        document.getElementById('accessForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const nameInput = document.getElementById('userName').value;
+            if(nameInput.trim() !== '') {
+                document.getElementById('welcomeUser').textContent = nameInput;
+                document.getElementById('loginOverlay').style.display = 'none';
+                document.getElementById('mainContent').classList.remove('hidden');
+            }
+        });
+    </script>
+</body>
+  </html>
